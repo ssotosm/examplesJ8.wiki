@@ -50,13 +50,5 @@ A zero-indexed array A consisting of N integers is given. An equilibrium
    For example, given array A shown above, the function may return 1, 3 or 7, as
    explained above.
    
-   Assume that:
-   
-   N is an integer within the range [0..100,000]; each element of array A is an
-   integer within the range [−2,147,483,648..2,147,483,647]. Complexity:
-   
-   expected worst-case time complexity is O(N); expected worst-case space
-   complexity is O(N), beyond input storage (not counting the storage required
-   for input arguments).
-
+  
 [Source](https://github.com/ssotosm/examplesJ8/tree/master/EquilibriumIndex)
