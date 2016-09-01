@@ -1,5 +1,5 @@
 
-### Use : Arrays/Stream/Copy/Map/Collectors 
+
 
 A zero-indexed array A consisting of N integers is given. An equilibrium
    index of this array is any integer P such that 0 ≤ P < N and the sum of
