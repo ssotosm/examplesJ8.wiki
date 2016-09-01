@@ -27,3 +27,8 @@
 * IntStream.generate(fib)
 * limit(10)
 * forEach(System.out::println)
+
+[Source](https://github.com/ssotosm/examplesJ8/blob/master/SamplesJ8/test/samples/TestFibonacci.java)
+
+
+***
