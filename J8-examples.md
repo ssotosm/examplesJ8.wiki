@@ -1,7 +1,7 @@
 
 ***
 
-### List Object to primitive array 
+### List to primitive array 
 
 `List<Integer> listNumbers = new ArrayList<Integer>() --> int[] array = new int[] {};`
 
