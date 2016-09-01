@@ -21,3 +21,5 @@ Write a function: class Solution {public int solution(int N);}
 that, given a positive integer N, returns the length of the shortest possible sequence satisfying the above conditions and end with N.
 
 For example, given N=18, the function should return 6, as explained above.
+
+[Source](https://github.com/ssotosm/examplesJ8/tree/master/SortestSequence)
